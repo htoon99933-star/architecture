@@ -115,16 +115,6 @@ The tables below cover the basic machine instructions that the program assembles
 | :---: | :--- | :---: | :---: | :---: |
 | **39** | `j print_f` | `000010` | `00000100000000000000101011` | `0x0810002B` |
 ```[cite: 11, 12, 13]
-
-4. اضغطي **`Commit changes...`** ثم **`Commit changes`**.
-
----
-
-### 2. ربط التقرير في `README.md`
-أضيفي هذا السطر داخل `README.md` (مثلاً تحت قسم `## 📁 Repository Structure` أو في قسم جديد `## 📄 Documentation`):
-
 ```markdown
 - **Full Project Report:** View team roles, notes, test cases, and instruction binary encoding in [`docs/REPORT.md`](docs/REPORT.md).
 ```[cite: 11, 12, 13]
-
-لو حابة نضيف أسماء الطالبات في جدول `Team and Contributions` داخل `docs/REPORT.md` أو نرفع صور اختبارات MARS لاحقاً، قولي لي وش تبغين نعدّل.
